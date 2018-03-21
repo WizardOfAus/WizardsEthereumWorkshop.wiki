@@ -9,12 +9,6 @@ Exercise to go with [Meetup #1 \[Introduction\] Bitcoin - A Thought Experiment I
 * [1 References](#1-references)
 * [2 Presentation - see slides](#2-presentation - see slides)
 * [3 Proof of Work](#3-proof of work)
-* [4 Mapping](#4-mapping)
-* [5 My Simple Token With Bugs](#5-my-simple-token-with-bugs)
-* [6 My Simple Token With Bugs Fixed](#6-my-simple-token-with-bugs-fixed)
-* [7 My Simple Token With SafeMath](#7-my-simple-token-with-safemath)
-* [8 Token Contract](#8-token-contract)
-* [9 Crowdsale/Token Contract](#9-crowdsaletoken-contract)
 
 <br />
 
