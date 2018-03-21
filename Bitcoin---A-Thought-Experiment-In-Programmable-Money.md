@@ -41,3 +41,7 @@ Exercise to go with [Meetup #1 \[Introduction\] Bitcoin - A Thought Experiment I
 * Fees
 * Mining
 * Double spend attempt
+
+<br />
+
+<hr />
