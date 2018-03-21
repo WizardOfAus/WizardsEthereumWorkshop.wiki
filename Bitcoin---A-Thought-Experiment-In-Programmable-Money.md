@@ -10,7 +10,7 @@ Exercise to go with [Meetup #1 \[Introduction\] Bitcoin - A Thought Experiment I
 * [2 Presentation - see slides](#2-presentation - see slides)
 * [2 Presentation - see slides](#2-presentation - see slides)
 * [3 Proof of Work](#3-proof of work)
-* [7 My Simple Token With SafeMath](#7-my-simple-token-with-safemath)
+* [7 My Simple Token With SafeMathwaea](#7-my-simple-token-with-safemath)
 * [8 Token Contract](#8-token-contract)
 * [9 Crowdsale/Token Contract](#9-crowdsaletoken-contract)
 
