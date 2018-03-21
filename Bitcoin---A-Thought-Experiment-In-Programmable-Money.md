@@ -7,7 +7,7 @@ Exercise to go with [Meetup #1 \[Introduction\] Bitcoin - A Thought Experiment I
 ### Table of contents
 
 * [1 References](#1-references)
-* [2 Presentation - see slides](#2-presentation-see slides)
+* [2 Presentation - see slides](#2-presentation-see-slides)
 * [3 Proof of Work](#3-proof-of-work)
 
 <br />
